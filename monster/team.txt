@@ -1,0 +1,39 @@
+Team Number: 11
+Team Leader: ياسين كرم فاروق محمد
+Project Idea: Monster Battle
+Team Size: 10 students
+
+Team Members and Part Assignments
+The ten responsibilities below follow the "The ten parts" table in the supplied Monster Battle project brief.
+
+1. مريم فرحات محمد خلف — Part 1: Object Finder
+   Responsibility: Object detection and deciding which objects count.
+
+2. رضوي محمد عباده — Part 2: Object Tracker
+   Responsibility: Keeping each monster associated with its object between frames.
+
+3. همس محمد حسين — Part 3: Game Rules
+   Responsibility: Turns, attacks, and the end of the game.
+
+4. منه لطفي علي — Part 4: Balance
+   Responsibility: Monster powers and the battle simulation.
+
+5. اروي عيسي محمد — Part 5: Monster Artist
+   Responsibility: Monster drawings, animation, and blending.
+
+6. رنا ثروت عبدالشافي — Part 6: Evolution
+   Responsibility: Monsters that evolve when two objects are combined.
+
+7. محمود اسماعيل عبدالقادر — Part 7: Collection
+   Responsibility: Monsters each player found, saved to a file.
+
+8. يوسف فريد محمد — Part 8: Rare Monsters
+   Responsibility: A rare monster for a rare object.
+
+9. رامز رضا روفائيل — Part 9: Test Lead
+   Responsibility: Test videos, right answers, and test results.
+
+10. ياسين كرم فاروق محمد (Team Leader) — Part 10: Report and Risks
+    Responsibility: The report, limitations, risks, and consent.
+
+Note: This is the proposed responsibility allocation based on the ten-part table supplied by the team. The team should confirm that it reflects the actual work completed by each student before submission.

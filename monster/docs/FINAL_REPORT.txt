@@ -1,0 +1,56 @@
+MONSTER BATTLE — FINAL CODE HANDOFF / STUDENT 9
+
+Scope: original 10-module project, existing pretrained YOLOv5s ONNX,
+original sprites and project plan, regression fixes and evaluation improvements.
+
+Verified in Linux Python environment using OpenCV 4.13.0, NumPy 2.3.5:
+- Independent checks: 38 PASS, 0 FAIL, 0 SKIP.
+- Prior audit baseline: 22/32 passed; previous fixed version: 32/32.
+  The final suite includes 6 additional checks, not 38 original checks.
+- Actual model loads; tested blank image and one real coffee-cup photo
+  (original, horizontal flip, dimmed). Not a six-class benchmark.
+- Mock end-to-end battle, rendering and temporary collection persistence pass.
+- Synthetic paired tracking: 15 objects, 300 object-position observations;
+  injected input accuracy 92.67%, output label + IoU accuracy 100%,
+  flicker/incorrect output 0%, ID/ownership jump 0%, unmatched tracks 0.
+  Passes synthetic targets. Exact synthetic ground-truth boxes are supplied
+  to tracker with randomized drops and mislabels; these figures are not YOLO accuracy.
+- Seeded 1,000-battle balance passes original aggregate <=70% criterion.
+  Pairwise imbalance persists (e.g. cup vs banana 3% vs 97%); stats unchanged.
+
+Fixes included:
+- Aspect-preserving letterbox, dark-frame gamma correction, class-aware NMS.
+- Spatial label smoothing, persistent player ownership, one-to-one tracking.
+- No track ID reuse within a tracker session after reset.
+- No new evolution or rarity from stale tracks; defeated monster cannot revive.
+- Turn inputs paused when either player lacks a visible object.
+- Battle species and rendered stats synchronized while preserving HP ratio.
+- Camera read failure no longer runs detector on a fake desk frame.
+- Mock mode no longer writes to the live Pokédex; missed tracks are not recorded.
+- p09 now evaluates paired players, shuffled detections, frame drops and wrong
+  labels; explicitly distinguishes injected-input from tracked-output metrics.
+- Added consent-gated live_accuracy_test.py with 300-sample schedule, CSV/TXT
+  output, partial-run indicator, per-class and strict single-object results.
+
+Outstanding validation:
+- No webcam was available in the test environment. Live six-class accuracy,
+  real tracking flicker/ID stability and Windows camera GUI remain unverified.
+- Live tool measures expected class in expected half, not annotated bbox IoU
+  or temporal tracking; manual real-world tracking checks still needed.
+- Fast motion, indistinguishable overlapping objects and prolonged occlusion
+  can still cause tracking errors. Existing class alias mappings are retained.
+- Pairwise combat tuning needs a team-approved design criterion; no change to
+  original stats, supported classes, sprites, or model weights.
+- Existing historical Pokédex data shipped by the original team is retained.
+
+Run commands from the monster directory:
+  python -m pip install -r requirements.txt
+  python test_monster.py .
+  python -m modules.p09_test_runner
+  python -m modules.p04_battle_balance
+  python main.py --mock
+  python main.py
+  python live_accuracy_test.py --consent
+
+Detailed output: test_results_final.txt, synthetic_evaluation_final.txt,
+balance_final.txt. Original plan and earlier audit reports remain in docs/.

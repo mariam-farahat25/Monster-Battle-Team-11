@@ -1,0 +1,8 @@
+=== Monster Battle Balance Report (1000 Monte Carlo Battles) ===
+  cell phone   (CyberDragon ): 68.85% win rate  [PASS]
+  banana       (VoltWyvern  ): 62.50% win rate  [PASS]
+  book         (ArcanePegasus): 55.65% win rate  [PASS]
+  cup          (HydroDragon ): 40.83% win rate  [PASS]
+  bottle       (FrostSerpent): 37.81% win rate  [PASS]
+  apple        (InfernoDragon): 35.24% win rate  [PASS]
+Overall Balance Check: PASS (All <= 70%)

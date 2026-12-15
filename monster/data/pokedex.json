@@ -1,0 +1,192 @@
+{
+  "P1:cup:rare=0:evo=0": {
+    "player_id": 1,
+    "species_key": "cup",
+    "display_name": "HydroCup",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 74,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:31:21"
+  },
+  "P2:apple:rare=0:evo=0": {
+    "player_id": 2,
+    "species_key": "apple",
+    "display_name": "CrimsonCore",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 3,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:09:32"
+  },
+  "P1:cup:rare=1:evo=0": {
+    "player_id": 1,
+    "species_key": "cup",
+    "display_name": "Shiny HydroCup",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 2,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:09:32"
+  },
+  "P1:bottle:rare=1:evo=0": {
+    "player_id": 1,
+    "species_key": "bottle",
+    "display_name": "Shiny FlaskTitan",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 1,
+    "wins": 0,
+    "last_seen": "2026-11-28 21:58:52"
+  },
+  "P2:bottle:rare=0:evo=0": {
+    "player_id": 2,
+    "species_key": "bottle",
+    "display_name": "FlaskTitan",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 73,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:31:57"
+  },
+  "P2:bottle:rare=1:evo=0": {
+    "player_id": 2,
+    "species_key": "bottle",
+    "display_name": "Shiny FlaskTitan",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 3,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:22:16"
+  },
+  "P1:book:rare=1:evo=0": {
+    "player_id": 1,
+    "species_key": "book",
+    "display_name": "Shiny TomeSage",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 1,
+    "wins": 0,
+    "last_seen": "2026-11-28 21:58:53"
+  },
+  "P2:banana:rare=1:evo=0": {
+    "player_id": 2,
+    "species_key": "banana",
+    "display_name": "Shiny VoltPeel",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 1,
+    "wins": 0,
+    "last_seen": "2026-11-28 21:58:53"
+  },
+  "P1:banana:rare=1:evo=0": {
+    "player_id": 1,
+    "species_key": "banana",
+    "display_name": "Shiny VoltPeel",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 3,
+    "wins": 0,
+    "last_seen": "2026-11-28 21:59:00"
+  },
+  "P2:apple:rare=1:evo=0": {
+    "player_id": 2,
+    "species_key": "apple",
+    "display_name": "Shiny CrimsonCore",
+    "is_rare": true,
+    "is_evolved": false,
+    "times_seen": 1,
+    "wins": 0,
+    "last_seen": "2026-11-28 21:58:54"
+  },
+  "P1:banana:rare=0:evo=0": {
+    "player_id": 1,
+    "species_key": "banana",
+    "display_name": "VoltPeel",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 5,
+    "wins": 0,
+    "last_seen": "2026-11-29 15:07:06"
+  },
+  "P1:banana:rare=1:evo=1": {
+    "player_id": 1,
+    "species_key": "banana",
+    "display_name": "Shiny PlasmaCrescent",
+    "is_rare": true,
+    "is_evolved": true,
+    "times_seen": 1,
+    "wins": 0,
+    "last_seen": "2026-11-28 21:58:58"
+  },
+  "P2:bottle:rare=0:evo=1": {
+    "player_id": 2,
+    "species_key": "bottle",
+    "display_name": "GlacierVessel",
+    "is_rare": false,
+    "is_evolved": true,
+    "times_seen": 9,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:31:16"
+  },
+  "P1:cup:rare=0:evo=1": {
+    "player_id": 1,
+    "species_key": "cup",
+    "display_name": "TsunamiChalice",
+    "is_rare": false,
+    "is_evolved": true,
+    "times_seen": 4,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:09:12"
+  },
+  "P1:bottle:rare=0:evo=0": {
+    "player_id": 1,
+    "species_key": "bottle",
+    "display_name": "FrostSerpent",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 41,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:31:10"
+  },
+  "P2:cup:rare=0:evo=0": {
+    "player_id": 2,
+    "species_key": "cup",
+    "display_name": "HydroDragon",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 27,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:31:20"
+  },
+  "P1:bottle:rare=0:evo=1": {
+    "player_id": 1,
+    "species_key": "bottle",
+    "display_name": "GlacierLeviathan",
+    "is_rare": false,
+    "is_evolved": true,
+    "times_seen": 1,
+    "wins": 0,
+    "last_seen": "2026-11-28 22:29:53"
+  },
+  "P2:cell phone:rare=0:evo=0": {
+    "player_id": 2,
+    "species_key": "cell phone",
+    "display_name": "CyberDragon",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 5,
+    "wins": 0,
+    "last_seen": "2026-11-29 15:06:58"
+  },
+  "P1:cell phone:rare=0:evo=0": {
+    "player_id": 1,
+    "species_key": "cell phone",
+    "display_name": "CyberDragon",
+    "is_rare": false,
+    "is_evolved": false,
+    "times_seen": 3,
+    "wins": 0,
+    "last_seen": "2026-11-29 15:07:03"
+  }
+}

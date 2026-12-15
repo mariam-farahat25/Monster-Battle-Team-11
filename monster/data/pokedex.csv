@@ -1,0 +1,20 @@
+entry_key,player_id,species_key,display_name,is_rare,is_evolved,times_seen,wins,last_seen
+P1:banana:rare=0:evo=0,1,banana,VoltPeel,False,False,5,0,2026-11-29 15:07:06
+P1:banana:rare=1:evo=0,1,banana,Shiny VoltPeel,True,False,3,0,2026-11-28 21:59:00
+P1:banana:rare=1:evo=1,1,banana,Shiny PlasmaCrescent,True,True,1,0,2026-11-28 21:58:58
+P1:book:rare=1:evo=0,1,book,Shiny TomeSage,True,False,1,0,2026-11-28 21:58:53
+P1:bottle:rare=0:evo=0,1,bottle,FrostSerpent,False,False,41,0,2026-11-28 22:31:10
+P1:bottle:rare=0:evo=1,1,bottle,GlacierLeviathan,False,True,1,0,2026-11-28 22:29:53
+P1:bottle:rare=1:evo=0,1,bottle,Shiny FlaskTitan,True,False,1,0,2026-11-28 21:58:52
+P1:cell phone:rare=0:evo=0,1,cell phone,CyberDragon,False,False,3,0,2026-11-29 15:07:03
+P1:cup:rare=0:evo=0,1,cup,HydroCup,False,False,74,0,2026-11-28 22:31:21
+P1:cup:rare=0:evo=1,1,cup,TsunamiChalice,False,True,4,0,2026-11-28 22:09:12
+P1:cup:rare=1:evo=0,1,cup,Shiny HydroCup,True,False,2,0,2026-11-28 22:09:32
+P2:apple:rare=0:evo=0,2,apple,CrimsonCore,False,False,3,0,2026-11-28 22:09:32
+P2:apple:rare=1:evo=0,2,apple,Shiny CrimsonCore,True,False,1,0,2026-11-28 21:58:54
+P2:banana:rare=1:evo=0,2,banana,Shiny VoltPeel,True,False,1,0,2026-11-28 21:58:53
+P2:bottle:rare=0:evo=0,2,bottle,FlaskTitan,False,False,73,0,2026-11-28 22:31:57
+P2:bottle:rare=0:evo=1,2,bottle,GlacierVessel,False,True,9,0,2026-11-28 22:31:16
+P2:bottle:rare=1:evo=0,2,bottle,Shiny FlaskTitan,True,False,3,0,2026-11-28 22:22:16
+P2:cell phone:rare=0:evo=0,2,cell phone,CyberDragon,False,False,5,0,2026-11-29 15:06:58
+P2:cup:rare=0:evo=0,2,cup,HydroDragon,False,False,27,0,2026-11-28 22:31:20

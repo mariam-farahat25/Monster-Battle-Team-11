@@ -1,0 +1,8 @@
+=== SYNTHETIC tracking evaluation (not real YOLO accuracy) ===
+Objects: 15; observations: 300
+Injected input accuracy: 92.67%
+Tracked accuracy (label + IoU >= 0.5): 100.00%
+Flicker / incorrect output: 0.00%
+ID / ownership jump rate: 0.00%
+Unmatched tracks: 0
+Synthetic plan targets: PASS

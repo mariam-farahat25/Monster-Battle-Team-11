@@ -1,0 +1,54 @@
+=== Built-in metrics ===
+{'objects_tested': 15.0, 'total_frames': 300.0, 'accuracy_pct': 100.0, 'flicker_rate_pct': 0.0, 'jump_rate_pct': 0.0}
+{'cup': 40.828402366863905, 'bottle': 37.8125, 'book': 55.654761904761905, 'banana': 62.5, 'cell phone': 68.84735202492212, 'apple': 35.24355300859599}
+=== Independent checks ===
+PASS | ONNX model loads | yolo_onnx
+PASS | Blank image has no detections | 0.530s first inference
+PASS | Real cup photo / normal | [('cup', 0.374)] 0.437s
+FAIL | Real cup photo / horizontal flip | [] 0.439s
+FAIL | Real cup photo / dim 35% | [] 0.368s
+INFO | Letterbox experiment | [('cup', 0.723)]
+PASS | Two identical objects move within own halves | 
+PASS | Tracks survive 12 missed frames | 
+PASS | Tracks expire on frame 13 | 
+FAIL | Single object crossing divider does not create ghost player | [(1, 1, 1), (2, 2, 0)]
+FAIL | Single crossing object cannot start 2-player battle | PLAYER_1_TURN
+FAIL | Label smoothing independent of detection list order | [('cup', (405, 260, 495, 380)), ('book', (205, 260, 295, 380))]
+PASS | No evolution before 6 frames | 
+PASS | Evolution after 6 nearby frames | 
+FAIL | Missed object cannot trigger evolution | 
+PASS | Rare classification waits for 5 votes | 
+PASS | Rare confirmed on fifth vote | 
+FAIL | Missed object cannot gain rare status | 
+PASS | Faster monster starts | 
+PASS | Attack accepted | 
+PASS | Input blocked during animation | 
+PASS | Turn switches | 
+PASS | Guard accepted | 
+PASS | Heal accepted | 
+PASS | HP stays below maximum | 
+FAIL | Battle pauses when both tracks lost | ANIMATING_ATTACK
+FAIL | Battle sprite and active species agree after object substitution | cup vs book
+PASS | Attack at 1 HP ends battle | 
+PASS | Reset clears battle | 
+FAIL | Rare upgrade cannot revive defeated monster | HP=1, PLAYER_2_TURN
+PASS | All six PNG sprites load with alpha | [np.True_, np.True_, np.True_, np.True_, np.True_, np.True_]
+PASS | Integrated mock battle finishes and renders | 10 frames, winner P1
+PASS | JSON/CSV persistence and winner saved | 
+=== Pairwise balance, 500 battles per pair ===
+cup        vs bottle    :  61.0% /  39.0%
+cup        vs book      :  25.4% /  74.6%
+cup        vs banana    :   3.0% /  97.0%
+cup        vs cell phone:  25.8% /  74.2%
+cup        vs apple     :  95.8% /   4.2%
+bottle     vs book      :  32.2% /  67.8%
+bottle     vs banana    :  87.0% /  13.0%
+bottle     vs cell phone:  29.6% /  70.4%
+bottle     vs apple     :   3.8% /  96.2%
+book       vs banana    :  34.2% /  65.8%
+book       vs cell phone:  39.4% /  60.6%
+book       vs apple     :  72.8% /  27.2%
+banana     vs cell phone:  54.2% /  45.8%
+banana     vs apple     :  65.4% /  34.6%
+cell phone vs apple     :  75.8% /  24.2%
+=== Independent checks: 22 PASS, 10 FAIL, 0 SKIP ===

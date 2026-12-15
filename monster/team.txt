@@ -35,6 +35,3 @@ The ten responsibilities below follow the "The ten parts" table in the supplied 
 
 10. ياسين كرم فاروق محمد (Team Leader) — Part 10: Report and Risks
     Responsibility: The report, limitations, risks, and consent.
-
-Note: Part assignments represent the team's agreed responsibility
-distribution for the Monster Battle project.

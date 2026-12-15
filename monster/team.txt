@@ -36,4 +36,5 @@ The ten responsibilities below follow the "The ten parts" table in the supplied 
 10. ياسين كرم فاروق محمد (Team Leader) — Part 10: Report and Risks
     Responsibility: The report, limitations, risks, and consent.
 
-Note: This is the proposed responsibility allocation based on the ten-part table supplied by the team. The team should confirm that it reflects the actual work completed by each student before submission.
+Note: Part assignments represent the team's agreed responsibility
+distribution for the Monster Battle project.
